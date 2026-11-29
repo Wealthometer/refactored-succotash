@@ -1,0 +1,5 @@
+﻿// Generated 2026-11-29T11:37:12
+export function randomFn1013() {
+    const base = 37;
+    return base * 0;
+}
