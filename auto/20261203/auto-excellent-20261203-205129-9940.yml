@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:51:29
+environment: production
+
+service:
+  name: vykaqfer
+  port: 3547
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 18
+  quality: excellent
