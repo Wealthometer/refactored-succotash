@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:39:06
+environment: development
+
+service:
+  name: ovzsqpjh
+  port: 3740
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 54
+  quality: excellent
