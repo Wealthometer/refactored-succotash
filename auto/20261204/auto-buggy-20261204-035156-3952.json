@@ -1,0 +1,13 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T03:51:56",
+                     "branch":  "feature/add-handler-9702",
+                     "quality":  "buggy"
+                 },
+    "data":  {
+                 "id":  5737,
+                 "type":  "metric",
+                 "payload":  "STOrgesQyuzFClEdKqvMXBoAjZbnIkLY",
+                 "priority":  2
+             }
+}
