@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:42:11
+environment: development
+
+service:
+  name: lsrtypvz
+  port: 3857
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 59
+  quality: standard
